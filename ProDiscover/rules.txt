@@ -1,0 +1,6 @@
+Trojan|cmd.exe
+Keylogger|GetAsyncKeyState
+Ransomware|AES_ENCRYPT
+Backdoor|CreateRemoteThread
+Downloader|URLDownloadToFile
+
